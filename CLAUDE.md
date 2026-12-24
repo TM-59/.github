@@ -10,7 +10,7 @@
 | `SECURITY.md` | この repo | 報告先は GitHub の非公開の脆弱性報告だけ。メールや外部のフォームを書かない |
 | `README.md`・`LICENSE`(MIT) | この repo | 既定のファイルを足したら README の表に 1 行 |
 
-写しが正と一致するかは、`tm issue export <空のディレクトリ>` の後に `diff -r <そのディレクトリ>/.github .github` が空であること。
+写しが正と一致するかは、`tm issue export <empty-dir>` の後に `diff -r <empty-dir>/.github .github` が空であること(`<empty-dir>` は書き出し先の空のディレクトリ)。
 
 ## 試験・CI
 - コードが無いので試験の入口(`Makefile`・`test-plan.json`)と workflow は置かない。確かめは上の `diff -r` と、公開の md の検査。
