@@ -16,3 +16,5 @@ Issue テンプレートのどの型も、目的・背景・範囲・進め方�
 閉じてよいかは「完成の定義」の項目がすべて確かめられたかで判断します。
 
 仕組みは GitHub の公式文書 [Creating a default community health file](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file) のとおりです。
+
+この repo の中身は [MIT License](LICENSE) で使えます(LICENSE は既定のファイルにならないので、他の repo にはそれぞれの LICENSE が要ります)。
