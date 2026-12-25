@@ -19,3 +19,7 @@
 ## 守ること
 - 公開 repo。commit・PR・Issue に生成 AI の署名を付けない。非公開の repo の名前・手元のパス・内部の道具の名前を md に書かない(commit 前と PR マージ前に公開の md の検査を通す)。
 - 変更は branch と PR で、本文に `Closes #<n>` と受入の照合。squash しない。
+
+## ブランチ
+
+- 作業ブランチ → `dev`(開発・検証)への PR → 本番の取り込みは `dev` → `main` の PR(merge commit)だけ。`main` は本番で保護あり(PR 必須・force push と削除の禁止)。`main` へ直接 push しない。
