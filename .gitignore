@@ -1,6 +1,6 @@
 .DS_Store
 *.swp
-# 秘密のファイルは commit しない(環境変数・鍵)
+# Never commit secrets (environment files and keys)
 .env
 .env.*
 *.pem

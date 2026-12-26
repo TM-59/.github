@@ -1,25 +1,29 @@
-# .github / このアカウントの既定のコミュニティ健全性ファイル
+# .github: default community health files for this account
 
-自前の物を持たない repo に GitHub が既定で出すファイル(Issue テンプレート・`SECURITY.md`)を置く公開 repo。
-仕組みは GitHub の公式文書「Creating a default community health file」。`LICENSE` は既定のファイルにならず、この repo だけに効く。
+A public repository that holds the files GitHub shows by default in repositories that have none of their own (issue templates and `SECURITY.md`).
+This follows GitHub's documentation, "Creating a default community health file". `LICENSE` is not a default file and applies to this repository only.
 
-## 置いている物と正
-| ファイル | 正 | 写し方・直し方 |
+## Files and their source
+
+| File | Source of truth | How to update |
 |---|---|---|
-| `.github/ISSUE_TEMPLATE/{feature,bug,research,human}.md`・`config.yml` | 管理用の非公開 repo の `rules/issue-templates/`(この repo は写し) | `tm issue export --lang en <dir>` で書き出し、`<dir>/.github/ISSUE_TEMPLATE/` をここへ写す。ここで手で直さない |
-| `SECURITY.md` | この repo | 報告先は GitHub の非公開の脆弱性報告だけ。メールや外部のフォームを書かない |
-| `README.md`・`LICENSE`(MIT) | この repo | 既定のファイルを足したら README の表に 1 行 |
+| `.github/ISSUE_TEMPLATE/{feature,bug,research,human}.md`, `config.yml` | The owner's private template set (this repository holds a copy) | Export the English templates with `tm issue export --lang en <dir>` and copy `<dir>/.github/ISSUE_TEMPLATE/` here. Do not edit them by hand |
+| `SECURITY.md` | This repository | Reports go only through GitHub's private vulnerability reporting. Do not add an email address or an external form |
+| `README.md`, `LICENSE` (MIT) | This repository | When a default file is added, add a row to the README table |
 
-写しが正と一致するかは、`tm issue export <empty-dir>` の後に `diff -r <empty-dir>/.github .github` が空であること(`<empty-dir>` は書き出し先の空のディレクトリ)。
+The copy matches its source when `diff -r <empty-dir>/.github .github` prints nothing after `tm issue export --lang en <empty-dir>` (`<empty-dir>` is an empty output directory).
 
-## 試験・CI
-- コードが無いので試験の入口(`Makefile`・`test-plan.json`)と workflow は置かない。確かめは上の `diff -r` と、公開の md の検査。
-- Dependabot の対象のマニフェストも無い(`dependabot.yml` を置かない)。
+## Tests and CI
 
-## 守ること
-- 公開 repo。commit・PR・Issue に生成 AI の署名を付けない。非公開の repo の名前・手元のパス・内部の道具の名前を md に書かない(commit 前と PR マージ前に公開の md の検査を通す)。
-- 変更は branch と PR で、本文に `Closes #<n>` と受入の照合。squash しない。
+- There is no code, so there is no test entry point (`Makefile`, `test-plan.json`) and no workflow. Checks are the `diff -r` above and the public Markdown scan.
+- There is no manifest for Dependabot, so there is no `dependabot.yml`.
 
-## ブランチ
+## Rules
 
-- 作業ブランチ → `dev`(開発・検証)への PR → 本番の取り込みは `dev` → `main` の PR(merge commit)だけ。`main` は本番で保護あり(PR 必須・force push と削除の禁止)。`main` へ直接 push しない。
+- **English only.** Issues, pull requests, comments, commit messages and files are written in English. This is a public repository.
+- Do not add generative-AI signatures to commits, pull requests or issues. Do not write private repository names, local paths or internal tool names in Markdown (run the public Markdown scan before committing and before merging).
+- Change files on a branch through a pull request whose body has `Closes #<n>` and the acceptance check. Do not squash.
+
+## Branches
+
+- Work branch → pull request to `dev` (development and verification) → release by a pull request from `dev` to `main` (merge commit). `main` is the protected release branch (pull request required, no force push, no deletion). Do not push to `main` directly.
