@@ -1,27 +1,27 @@
 ---
-name: 本人の作業
-about: 担当(エージェント)ではできず、本人の操作が要る作業(認証・支払い・画面の操作など)
-title: "本人: "
+name: Owner task
+about: Work that an agent cannot do and that needs the owner's own action (sign-in, payment, operating a screen)
+title: "owner: "
 ---
 
-## 目的
-<!-- この操作が済むと何が進むか -->
+## Purpose
+<!-- What moves forward once this action is done -->
 
-## 背景
-<!-- なぜ本人の操作が要るか(権限・認証・契約など)と日付 -->
+## Background
+<!-- Why the owner's action is needed (permission, sign-in, contract) and the date -->
 
-## 範囲
-<!-- 操作する場所(サービス・画面・端末) -->
+## Scope
+<!-- Where the action happens (service, screen, device) -->
 
-## 進め方
-<!-- 本人の手順。コピペで実行できる完全形(コマンド全文、画面の場所と番号付きの操作)。手順の置き場があればそこへのリンク -->
+## Plan
+<!-- The owner's steps, complete enough to copy and run (full commands, screen locations and numbered actions). Link to where the steps live, if anywhere -->
 1. 
 
-## 完成の定義
-- [ ] (確かめ方: 担当が結果を読める形で。例: コマンドの出力・画面の表示)
+## Definition of Done
+- [ ] (verify: in a form the agent can read, e.g. command output or what the screen shows)
 
-## やらないこと
+## Out of scope
 - 
 
-## 根拠
+## References
 - 
