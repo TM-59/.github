@@ -1,41 +1,41 @@
 ---
-name: 不具合
-about: 期待と違う動き。直す前に再現手順と影響を書く
+name: Bug
+about: Behavior that differs from what is expected. Write the steps to reproduce and the impact before fixing
 title: "bug: "
 labels: bug
 ---
 
-## 目的
-<!-- 直すと何が戻るか(1 文) -->
+## Purpose
+<!-- What comes back once this is fixed (one sentence) -->
 
-## 再現手順
+## Steps to reproduce
 1. 
 
-## 期待
-<!-- 本来どうなるべきか -->
+## Expected
+<!-- What should happen -->
 
-## 実際
-<!-- 何が起きたか(出力・画面・エラー文はそのまま) -->
+## Actual
+<!-- What happened (paste output, screen text and error messages as they are) -->
 
-## 影響
-<!-- 誰が・どの範囲で・どれくらい困るか。回避策があれば -->
+## Impact
+<!-- Who is affected, how widely and how badly. Any workaround -->
 
-## 背景
-<!-- 見つけた経緯と日付 -->
+## Background
+<!-- How and when it was found -->
 
-## 範囲
-<!-- 直す場所。原因の見当があれば -->
+## Scope
+<!-- Where to fix it. Any guess at the cause -->
 
-## 進め方
-1. 再現する試験を先に足す(赤を確かめる)
+## Plan
+1. Add a test that reproduces it first (confirm it is red)
 2. 
 
-## 完成の定義
-- [ ] 再現手順で期待どおりになる(確かめ方: )
-- [ ] 再現の試験が足され、緑になる(確かめ方: )
+## Definition of Done
+- [ ] The steps to reproduce now give the expected result (verify: )
+- [ ] A reproducing test is added and passes (verify: )
 
-## やらないこと
+## Out of scope
 - 
 
-## 根拠
+## References
 - 

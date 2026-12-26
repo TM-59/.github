@@ -1,37 +1,37 @@
 ---
-name: 調査・研究
-about: 問いに答える調査・比較・実験。測り方と採否の決まりを結果を見る前に固定する
-title: "調査: "
+name: Research
+about: A study, comparison or experiment that answers a question. Fix the method and the decision rule before looking at results
+title: "research: "
 ---
 
-## 目的
-<!-- この問いに答えると、何を決められるか -->
+## Purpose
+<!-- What can be decided once this question is answered -->
 
-## 問い
-<!-- 答えが「はい/いいえ」か数値で返る形に -->
+## Question
+<!-- Phrase it so the answer is yes/no or a number -->
 
-## 測り方
-<!-- 対象・データ・手順・回数・環境。結果を見る前に固定する -->
+## Method
+<!-- Subject, data, procedure, repetitions, environment. Fix them before looking at results -->
 
-## 採否の決まり
-<!-- 結果を見る前に固定する。例: 指標 X が Y 以上なら採用、未満なら不採用と理由を記録 -->
+## Decision rule
+<!-- Fix it before looking at results. Example: adopt if metric X is Y or more, otherwise reject and record why -->
 
-## 背景
-<!-- 依頼者の要旨と日付 -->
+## Background
+<!-- The requester's point and the date -->
 
-## 範囲
+## Scope
 - 
 
-## 進め方
+## Plan
 1. 
 
-## 完成の定義
-- [ ] 問いへの答え(数値・判定)と、採否の決まりに当てた結果が書かれている(確かめ方: )
-- [ ] 再現できる手順・データの置き場が書かれている(確かめ方: )
+## Definition of Done
+- [ ] The answer to the question (number or verdict) and the result under the decision rule are written down (verify: )
+- [ ] Reproducible steps and the location of the data are written down (verify: )
 
-## やらないこと
+## Out of scope
 - 
 
-## 根拠
-<!-- 一次資料・公式文書(取得日つき)・計測の記録 -->
+## References
+<!-- Primary sources, official documents (with the date retrieved), measurement records -->
 - 
