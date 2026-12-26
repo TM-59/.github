@@ -6,7 +6,7 @@
 ## 置いている物と正
 | ファイル | 正 | 写し方・直し方 |
 |---|---|---|
-| `.github/ISSUE_TEMPLATE/{feature,bug,research,human}.md`・`config.yml` | 管理用の非公開 repo の `rules/issue-templates/`(この repo は写し) | `tm issue export <dir>` で書き出し、`<dir>/.github/ISSUE_TEMPLATE/` をここへ写す。ここで手で直さない |
+| `.github/ISSUE_TEMPLATE/{feature,bug,research,human}.md`・`config.yml` | 管理用の非公開 repo の `rules/issue-templates/`(この repo は写し) | `tm issue export --lang en <dir>` で書き出し、`<dir>/.github/ISSUE_TEMPLATE/` をここへ写す。ここで手で直さない |
 | `SECURITY.md` | この repo | 報告先は GitHub の非公開の脆弱性報告だけ。メールや外部のフォームを書かない |
 | `README.md`・`LICENSE`(MIT) | この repo | 既定のファイルを足したら README の表に 1 行 |
 
