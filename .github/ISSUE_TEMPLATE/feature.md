@@ -1,29 +1,29 @@
 ---
-name: 機能・改善
-about: 新しい機能・改善・マイルストーン。目的と完成の定義を先に書く
+name: Feature or improvement
+about: A new feature, an improvement or a milestone. Write the purpose and the definition of done first
 title: "M<n>: "
 labels: milestone
 ---
 
-## 目的
-<!-- この Issue が済むと、誰の何がどう良くなるかを 1〜2 文で -->
+## Purpose
+<!-- Who gets what better once this issue is done, in one or two sentences -->
 
-## 背景
-<!-- 依頼者の要旨と日付(例: 2026-01-31 依頼者、要旨)。強い言い回しは要旨にする -->
+## Background
+<!-- The requester's point and the date (e.g. 2026-01-31 requester, summary). Summarize strong wording -->
 
-## 範囲
-<!-- 触る物(repo・画面・コマンド・ファイル)。範囲の外は「やらないこと」へ -->
+## Scope
+<!-- What this touches (repo, screen, command, file). Anything outside goes to "Out of scope" -->
 
-## 進め方
+## Plan
 1. 
 
-## 完成の定義
-<!-- 閉じてよいかを 1 つの基準で判断できるように。各項目に確かめ方(コマンド・試験・画面・数値)を付ける -->
-- [ ] (確かめ方: )
+## Definition of Done
+<!-- One clear basis for closing. Give each item a way to verify it (command, test, screen, number) -->
+- [ ] (verify: )
 
-## やらないこと
+## Out of scope
 - 
 
-## 根拠
-<!-- 関係する Issue・PR・文書・計測 -->
+## References
+<!-- Related issues, pull requests, documents and measurements -->
 - 
